@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunal Agarwal — Portfolio</title>
+  <meta name="description" content="CSE (AI/ML) Student | Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-image: url('bg.jpg') !important; background-size: cover !important; background-position: center !important; background-attachment: fixed !important;">
+
+  <!-- Interactive Background Canvas -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <nav id="navbar" class="navbar">
+    <div class="nav-pill">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero section">
+    <div class="hero-content-top reveal-up">
+      <div class="hero-top-text">
+        <p class="hero-subtitle">CSE AIML Student</p>
+        <p class="hero-desc">Currently studying at Manav Rachna University. Passionate about building modern web experiences and exploring AI.</p>
+      </div>
+      <div class="hero-right-img">
+        <img src="ChatGPT Image Apr 26, 2026, 08_17_37 PM.png" alt="Kunal Agarwal" class="hero-profile-img">
+      </div>
+    </div>
+    
+    <div class="hero-title-wrapper reveal-up" style="transition-delay: 0.1s;">
+      <h1 class="hero-name">KUNAL AGARWAL</h1>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about section">
+    <div class="container container-sm">
+      <h2 class="section-title reveal-up">ABOUT ME</h2>
+      <div class="about-content reveal-up">
+        <p class="about-text">
+          I'm a student developer blending code and creativity to build intelligent, minimal, and performant web experiences. I love crafting interfaces that feel as good as they look.
+        </p>
+        <div class="about-highlights">
+          <div class="hl-item"><span class="hl-dot"></span>DPSG (Schooling)</div>
+          <div class="hl-item"><span class="hl-dot"></span>Manav Rachna University (CSE AI/ML)</div>
+          <div class="hl-item"><span class="hl-dot"></span>Interests: AI, Development, Design</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects section">
+    <div class="container container-lg">
+      <h2 class="section-title text-center reveal-up">SELECTED WORKS</h2>
+      
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-item proj-left reveal-up">
+          <div class="proj-card">
+            <img class="proj-img-placeholder" src="lib_mgmt.png" alt="Library Management System">
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Library Management System</h3>
+            <p class="proj-desc">A digital dashboard for managing library operations, book inventory, and analytics.</p>
+            <a href="https://github.com/kunalagarwal1312-svg/Nova-Reach-Web-Development" target="_blank" class="view-code-btn">View Code</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-item proj-right reveal-up mt-large">
+          <div class="proj-card">
+            <img class="proj-img-placeholder" src="food_app.png" alt="Food Delivery App">
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Food Delivery App</h3>
+            <p class="proj-desc">A beautiful, seamless mobile user interface for food ordering and delivery tracking.</p>
+            <a href="https://github.com/kunalagarwal1312-svg/Food-delivery-app" target="_blank" class="view-code-btn">View Code</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-item proj-left reveal-up mt-large">
+          <div class="proj-card">
+            <img class="proj-img-placeholder" src="nova_reach.png" alt="Nova Reach">
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Nova Reach</h3>
+            <p class="proj-desc">A premium, dark-themed futuristic landing page meticulously designed for a web development agency.</p>
+            <a href="https://github.com/kunalagarwal1312-svg/Nova-Reach-Web-Development" target="_blank" class="view-code-btn">View Code</a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-item proj-right reveal-up mt-large">
+          <div class="proj-card">
+            <img class="proj-img-placeholder" src="resume_parser.png" alt="Resume Parser">
+          </div>
+          <div class="proj-info">
+            <h3 class="proj-title">Resume Parser</h3>
+            <p class="proj-desc">An AI-powered SaaS application capable of extracting, parsing, and scoring applicant resumes.</p>
+            <a href="https://github.com/kunalagarwal1312-svg/resume-parser" target="_blank" class="view-code-btn">View Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills section">
+    <div class="container container-sm">
+      <h2 class="section-title text-center reveal-up">CAPABILITIES</h2>
+      <div class="skills-flex reveal-up">
+        
+        <div class="skill-circle-wrap">
+          <div class="skill-circle">
+            <div class="skill-shine"></div>
+            <span>Web Dev</span>
+          </div>
+          <div class="skill-reflection"></div>
+        </div>
+
+        <div class="skill-circle-wrap">
+          <div class="skill-circle">
+            <div class="skill-shine"></div>
+            <span>AI / ML</span>
+          </div>
+          <div class="skill-reflection"></div>
+        </div>
+
+        <div class="skill-circle-wrap">
+          <div class="skill-circle">
+            <div class="skill-shine"></div>
+            <span>Python</span>
+          </div>
+          <div class="skill-reflection"></div>
+        </div>
+
+        <div class="skill-circle-wrap">
+          <div class="skill-circle">
+            <div class="skill-shine"></div>
+            <span>React.js</span>
+          </div>
+          <div class="skill-reflection"></div>
+        </div>
+
+        <div class="skill-circle-wrap">
+          <div class="skill-circle">
+            <div class="skill-shine"></div>
+            <span>UI / UX</span>
+          </div>
+          <div class="skill-reflection"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact section">
+    <div class="container container-md">
+      
+      <!-- Big Contact Button -->
+      <div class="contact-center reveal-up">
+        <button class="big-connect-btn" onclick="window.location.href='mailto:kunalagarwal1312@gmail.com'">
+          <div class="btn-top">Connect</div>
+        </button>
+      </div>
+
+      <!-- Social Footer Pill -->
+      <div class="social-footer-pill reveal-up">
+        <div class="email-part">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <a href="mailto:kunalagarwal1312@gmail.com">kunalagarwal1312@gmail.com</a>
+        </div>
+        <div class="socials-part">
+          <a href="https://x.com/KunalAgarw96341" target="_blank" class="social-icon logo-x" aria-label="X (Twitter)">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/?hl=en" target="_blank" class="social-icon logo-ig" aria-label="Instagram">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/kunal-agarwal-291554375/" target="_blank" class="social-icon logo-in" aria-label="LinkedIn">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/kunalagarwal1312-svg" target="_blank" class="social-icon logo-gh" aria-label="GitHub">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
